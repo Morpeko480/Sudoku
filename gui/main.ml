@@ -30,8 +30,8 @@ let () =
   let window =
     GWindow.window
       ~title:"Sudoku"
-      ~width:400
-      ~height:600
+      ~width:430
+      ~height:650
       ~border_width:12
       ~decorated:true
       ()

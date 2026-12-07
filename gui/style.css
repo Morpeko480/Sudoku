@@ -1,96 +1,51 @@
+window {
+    background-color: #F5F1E8;
+}
 
 entry.sudoku-cell {
-    min-width: 48px;
-    min-height: 48px;
-
-    padding: 0;
-    margin: 0;
-
-    border: 1px solid #999999;
-    border-radius: 0;
-
-    background-color: #ffffff;
-    color: #222222;
-
-    font-size: 25px;
+    background-color: white;
+    color: black;
+    font-size: 20px;
     font-weight: bold;
+    border: 1px solid #D8D1C3;
+}
+
+entry.sudoku-cell:focus {
+    border: 2px solid #A69D8D;
 }
 
 entry.sudoku-cell.box-right {
-    border-right: 3px solid #222222;
+    border-right: 3px solid #A69D8D;
 }
 
 entry.sudoku-cell.box-bottom {
-    border-bottom: 3px solid #222222;
+    border-bottom: 3px solid #A69D8D;
 }
 
-entry.sudoku-cell:hover {
-    background-color: #e8efff;
+entry.sudoku-cell.correct {
+    background-color: #DDE9D7;
+    color: green;
 }
 
-entry.sudoku-cell:active {
-    background-color: #cddcff;
-}
-
-entry.mistake {
+entry.sudoku-cell.mistake {
+    background-color: #F3DEDA;
     color: red;
 }
 
-entry.correct {
-    color: green;
-}
 button.easy_button {
-    border: 1px solid #000000;
-    border-radius: 0;
-
-    background-color: #73eb7d;
-    color: #5ecf5a;
-
-    font-size: 20px;
-    font-weight: bold;
-}
-
-button.easy_button:hover {
-    background-color: green;
+    background-image: none;
+    background-color: rgb(197, 228, 187);
+    color: black;
 }
 
 button.medium_button {
-    border: 1px solid #000000;
-    border-radius: 0;
-
-    background-color: #73eb7d;
-    color: #e9be61;
-
-    font-size: 20px;
-    font-weight: bold;
-}
-
-button.medium_button:hover {
-    background-color: green;
+    background-image: none;
+    background-color: rgb(226, 223, 176);
+    color: black;
 }
 
 button.hard_button {
-    border: 1px solid #000000;
-    border-radius: 0;
-
-    background-color: #73eb7d;
-    color: #eb6464;
-
-    font-size: 20px;
-    font-weight: bold;
-}
-
-button.hard_button:hover {
-    background-color: green;
-}
-
-button.solve_button {
-    border: 1px solid #000000;
-    border-radius: 0;
-
-    background-color: #73eb7d;
-    color: #000000;
-
-    font-size: 20px;
-    font-weight: bold;
+    background-image: none;
+    background-color: rgb(235, 174, 174);
+    color: black;
 }
